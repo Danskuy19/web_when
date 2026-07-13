@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Our Love Story - A cinematic romantic journey" />
+    <meta name="theme-color" content="#0f0f1a" />
+    <title>Our Love Story ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor-orb" id="cursor-orb"></div>
+    <div class="cursor-trail" id="cursor-trail"></div>
+    <div class="cursor-sparkles" id="cursor-sparkles"></div>
+
+    <!-- Background -->
+    <div class="bg-layer bg-aurora" id="bg-aurora"></div>
+    <div class="bg-layer bg-stars" id="bg-stars"></div>
+    <div class="bg-layer bg-mesh" id="bg-mesh"></div>
+    <div class="bg-layer bg-glow" id="bg-glow"></div>
+    <div class="bg-layer bg-noise" id="bg-noise"></div>
+    <div class="bg-layer bg-fog" id="bg-fog"></div>
+    <div class="bg-layer bg-light-rays" id="bg-light-rays"></div>
+    <canvas class="bg-canvas" id="bg-canvas"></canvas>
+    <div class="moon-glow" id="moon-glow"></div>
+    <div class="mouse-spotlight" id="mouse-spotlight"></div>
+
+    <!-- ====================
+         NAVIGATION
+    ==================== -->
+    <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-brand">
+            <span class="nav-heart" aria-hidden="true">💕</span>
+            <span class="nav-title">Our Story</span>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero" class="nav-link" data-section="hero">Home</a></li>
+            <li><a href="#love-counter" class="nav-link" data-section="love-counter">Time Together</a></li>
+            <li><a href="#timeline" class="nav-link" data-section="timeline">Journey</a></li>
+            <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+            <li><a href="#letter" class="nav-link" data-section="letter">Letter</a></li>
+            <li><a href="#memory-book" class="nav-link" data-section="memory-book">Memories</a></li>
+            <li><a href="#film-strip" class="nav-link" data-section="film-strip">Film</a></li>
+            <li><a href="#countdown" class="nav-link" data-section="countdown">Countdown</a></li>
+            <li><a href="#love-map" class="nav-link" data-section="love-map">Love Map</a></li>
+        </ul>
+    </nav>
+
+    <!-- ====================
+         HERO SECTION
+    ==================== -->
+    <section class="hero" id="hero" aria-label="Hero section">
+        <div class="hero-content">
+            <div class="hero-badge" data-reveal="fade-up">
+                <span class="badge-line"></span>
+                <span class="badge-text">Our Love Story</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-reveal="fade-up" data-delay="200">Every Moment</span>
+                <span class="title-line title-accent" data-reveal="fade-up" data-delay="400">With You</span>
+                <span class="title-line" data-reveal="fade-up" data-delay="600">Is Magic</span>
+            </h1>
+            <p class="hero-subtitle" data-reveal="fade-up" data-delay="800">A journey of love, laughter, and forever memories</p>
+            <div class="hero-3d-heart" data-reveal="scale" data-delay="1000">
+                <div class="heart-container">
+                    <div class="heart-3d">
+                        <div class="heart-face heart-front">❤️</div>
+                        <div class="heart-face heart-back">💖</div>
+                        <div class="heart-face heart-left">💕</div>
+                        <div class="heart-face heart-right">💗</div>
+                        <div class="heart-face heart-top">💝</div>
+                        <div class="heart-face heart-bottom">💘</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-cta" data-reveal="fade-up" data-delay="1200">
+                <a href="#timeline" class="btn-magnetic btn-primary">
+                    <span class="btn-text">Begin Our Journey</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-floating-glow" id="hero-floating-glow" aria-hidden="true"></div>
+        <div class="hero-parallax-layer" data-speed="0.2"><div class="floating-petal petal-1">🌹</div></div>
+        <div class="hero-parallax-layer" data-speed="0.4"><div class="floating-petal petal-2">🌸</div></div>
+        <div class="hero-parallax-layer" data-speed="0.6"><div class="floating-petal petal-3">🌺</div></div>
+        <div class="scroll-indicator" id="scroll-indicator">
+            <span class="scroll-text">Scroll to explore</span>
+            <div class="scroll-line"><div class="scroll-dot"></div></div>
+        </div>
+    </section>
+
+    <!-- ====================
+         LOVE COUNTER
+    ==================== -->
+    <section class="love-counter-section" id="love-counter" aria-label="Love counter">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Time Together</span>
+                <h2 class="section-title">Every Second Counts</h2>
+                <p class="section-desc">Our love has been growing since the day we met</p>
+            </div>
+            <div class="counter-grid" data-reveal="fade-up" data-delay="200">
+                <div class="counter-card glass-card">
+                    <div class="counter-number" id="counter-days">0</div>
+                    <div class="counter-label">Days</div>
+                    <div class="counter-icon">📅</div>
+                </div>
+                <div class="counter-card glass-card">
+                    <div class="counter-number" id="counter-hours">0</div>
+                    <div class="counter-label">Hours</div>
+                    <div class="counter-icon">⏰</div>
+                </div>
+                <div class="counter-card glass-card">
+                    <div class="counter-number" id="counter-minutes">0</div>
+                    <div class="counter-label">Minutes</div>
+                    <div class="counter-icon">⏳</div>
+                </div>
+                <div class="counter-card glass-card">
+                    <div class="counter-number" id="counter-seconds">0</div>
+                    <div class="counter-label">Seconds</div>
+                    <div class="counter-icon">💫</div>
+                </div>
+            </div>
+            <div class="counter-start-date" data-reveal="fade-up" data-delay="400">
+                <span class="start-label">Since</span>
+                <span class="start-date" id="start-date">January 1, 2020</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         LOVE METER (FITUR BARU)
+    ==================== -->
+    <section class="love-meter-section" id="love-meter" aria-label="Love Meter">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Heartbeat</span>
+                <h2 class="section-title">Our Love Meter</h2>
+                <p class="section-desc">How strong our love has grown</p>
+            </div>
+            <div class="love-meter-container" data-reveal="fade-up" data-delay="200">
+                <div class="love-meter-bar">
+                    <div class="love-meter-fill" id="love-meter-fill" style="width: 87%;"></div>
+                    <div class="love-meter-glow"></div>
+                </div>
+                <div class="love-meter-info">
+                    <span class="love-meter-label">❤️ Love Level</span>
+                    <span class="love-meter-percent" id="love-meter-percent">87%</span>
+                </div>
+                <div class="love-meter-hearts" id="love-meter-hearts">
+                    <span>❤️</span><span>❤️</span><span>❤️</span><span>❤️</span><span>❤️</span>
+                    <span>❤️</span><span>❤️</span><span>❤️</span><span>❤️</span><span>❤️</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         TIMELINE
+    ==================== -->
+    <section class="timeline-section" id="timeline" aria-label="Love timeline">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Our Journey</span>
+                <h2 class="section-title">Love Timeline</h2>
+                <p class="section-desc">The beautiful chapters of our love story</p>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-line" id="timeline-line" aria-hidden="true"></div>
+                <div class="timeline-items">
+                    <div class="timeline-item" data-reveal="fade-left">
+                        <div class="timeline-icon glass-icon">💘</div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">January 2020</span>
+                            <h3 class="timeline-title">First Meeting</h3>
+                            <p class="timeline-desc">The day our eyes met and the world stopped for a moment.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal="fade-right">
+                        <div class="timeline-icon glass-icon">🌹</div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">February 2020</span>
+                            <h3 class="timeline-title">First Date</h3>
+                            <p class="timeline-desc">Coffee, laughter, and hours that felt like minutes.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal="fade-left">
+                        <div class="timeline-icon glass-icon">💕</div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">June 2020</span>
+                            <h3 class="timeline-title">Officially Together</h3>
+                            <p class="timeline-desc">The day we decided to write our story together.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal="fade-right">
+                        <div class="timeline-icon glass-icon">✈️</div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">August 2021</span>
+                            <h3 class="timeline-title">First Trip Together</h3>
+                            <p class="timeline-desc">Adventures, new places, and making memories.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal="fade-left">
+                        <div class="timeline-icon glass-icon">🏠</div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">March 2022</span>
+                            <h3 class="timeline-title">Moving In Together</h3>
+                            <p class="timeline-desc">Home is wherever you are.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal="fade-right">
+                        <div class="timeline-icon glass-icon">💍</div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">December 2024</span>
+                            <h3 class="timeline-title">The Proposal</h3>
+                            <p class="timeline-desc">Under the stars, I asked you to be mine forever.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         GALLERY
+    ==================== -->
+    <section class="gallery-section" id="gallery" aria-label="Photo gallery">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Captured Moments</span>
+                <h2 class="section-title">Our Gallery</h2>
+                <p class="section-desc">Polaroids of our beautiful memories together</p>
+            </div>
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item polaroid" data-reveal="fade-up" data-delay="0">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-image">
+                            <img src="images/foto1.jpg" alt="Our first photo together" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                            <div class="polaroid-overlay"><span class="polaroid-zoom">🔍</span></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <span class="caption-date">Jan 2020</span>
+                            <span class="caption-text">Where it all began</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item polaroid" data-reveal="fade-up" data-delay="100">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-image">
+                            <img src="images/foto2.jpg" alt="Our first date" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                            <div class="polaroid-overlay"><span class="polaroid-zoom">🔍</span></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <span class="caption-date">Feb 2020</span>
+                            <span class="caption-text">First date magic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item polaroid" data-reveal="fade-up" data-delay="200">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-image">
+                            <img src="images/foto3.jpg" alt="Our adventure" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                            <div class="polaroid-overlay"><span class="polaroid-zoom">🔍</span></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <span class="caption-date">Aug 2021</span>
+                            <span class="caption-text">Adventure awaits</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item polaroid" data-reveal="fade-up" data-delay="300">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-image">
+                            <img src="images/foto4.jpg" alt="Our cozy moments" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                            <div class="polaroid-overlay"><span class="polaroid-zoom">🔍</span></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <span class="caption-date">Mar 2022</span>
+                            <span class="caption-text">Home sweet home</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item polaroid" data-reveal="fade-up" data-delay="400">
+                    <div class="polaroid-frame">
+                        <div class="polaroid-image">
+                            <img src="images/foto5.jpg" alt="Our special moment" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                            <div class="polaroid-overlay"><span class="polaroid-zoom">🔍</span></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <span class="caption-date">Dec 2024</span>
+                            <span class="caption-text">Forever & always</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         LIGHTBOX
+    ==================== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox" aria-hidden="true">
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">×</button>
+            <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">‹</button>
+            <img class="lightbox-image" id="lightbox-image" src="" alt="" />
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+            <button class="lightbox-next" id="lightbox-next" aria-label="Next image">›</button>
+        </div>
+    </div>
+
+    <!-- ====================
+         LOVE LETTER
+    ==================== -->
+    <section class="letter-section" id="letter" aria-label="Love letter">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">From My Heart</span>
+                <h2 class="section-title">Love Letter</h2>
+                <p class="section-desc">A letter written with all the love in my heart</p>
+            </div>
+            <div class="envelope-container" data-reveal="fade-up" data-delay="200">
+                <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Click to open love letter">
+                    <div class="envelope-back"></div>
+                    <div class="envelope-flap" id="envelope-flap" aria-hidden="true"></div>
+                    <div class="envelope-front">
+                        <div class="wax-seal" id="wax-seal" role="button" tabindex="0" aria-label="Wax seal, click to open">
+                            <span class="seal-heart">💌</span>
+                            <span class="seal-text">For You</span>
+                        </div>
+                        <div class="envelope-address">
+                            <span class="address-line">To My Beloved</span>
+                            <span class="address-line">With All My Love</span>
+                        </div>
+                    </div>
+                    <div class="letter-paper" id="letter-paper">
+                        <div class="letter-content">
+                            <div class="letter-header">
+                                <span class="letter-date" id="letter-date"></span>
+                            </div>
+                            <div class="letter-body">
+                                <p class="typewriter-text" id="typewriter-text"></p>
+                            </div>
+                            <div class="letter-signature">
+                                <span class="signature-name">Forever Yours,</span>
+                                <span class="signature-heart">❤️</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="envelope-reflection" aria-hidden="true"></div>
+            </div>
+            <div class="letter-hint" id="letter-hint" data-reveal="fade-up" data-delay="400">
+                <span class="hint-text">Click the envelope to open my letter</span>
+                <span class="hint-arrow">👆</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         MEMORY BOOK
+    ==================== -->
+    <section class="memory-book-section" id="memory-book" aria-label="Memory book">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Our Book</span>
+                <h2 class="section-title">Memory Book</h2>
+                <p class="section-desc">Flip through the pages of our beautiful story</p>
+            </div>
+            <div class="book-container" data-reveal="fade-up" data-delay="200">
+                <div class="book-3d" id="book-3d">
+                    <div class="book-cover" id="book-cover" role="button" tabindex="0" aria-label="Click to open memory book">
+                        <div class="cover-design">
+                            <span class="cover-icon">📖</span>
+                            <h3 class="cover-title">Our Love Story</h3>
+                            <span class="cover-subtitle">A Collection of Beautiful Memories</span>
+                            <span class="cover-hint">Click to open</span>
+                        </div>
+                    </div>
+                    <div class="book-pages" id="book-pages">
+                        <div class="book-page active" data-page="0">
+                            <div class="page-content">
+                                <img src="images/foto1.jpg" alt="Memory 1" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                                <p class="page-caption">The beginning of everything beautiful</p>
+                            </div>
+                        </div>
+                        <div class="book-page" data-page="1">
+                            <div class="page-content">
+                                <img src="images/foto2.jpg" alt="Memory 2" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                                <p class="page-caption">Our first adventure together</p>
+                            </div>
+                        </div>
+                        <div class="book-page" data-page="2">
+                            <div class="page-content">
+                                <img src="images/foto3.jpg" alt="Memory 3" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                                <p class="page-caption">Laughing through life together</p>
+                            </div>
+                        </div>
+                        <div class="book-page" data-page="3">
+                            <div class="page-content">
+                                <img src="images/foto4.jpg" alt="Memory 4" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                                <p class="page-caption">Building our dreams together</p>
+                            </div>
+                        </div>
+                        <div class="book-page" data-page="4">
+                            <div class="page-content">
+                                <img src="images/foto5.jpg" alt="Memory 5" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" />
+                                <p class="page-caption">Forever starts here</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-controls" id="book-controls">
+                        <button class="book-btn btn-prev" id="book-prev" aria-label="Previous page">‹ Prev</button>
+                        <span class="book-page-num" id="book-page-num">1 / 5</span>
+                        <button class="book-btn btn-next" id="book-next" aria-label="Next page">Next ›</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         FILM STRIP
+    ==================== -->
+    <section class="film-strip-section" id="film-strip" aria-label="Film strip memories">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Cinematic</span>
+                <h2 class="section-title">Film Strip</h2>
+                <p class="section-desc">Our memories captured in frames</p>
+            </div>
+            <div class="film-strip-container" data-reveal="fade-up" data-delay="200">
+                <div class="film-strip" id="film-strip-track">
+                    <div class="film-frame">
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-image"><img src="images/foto1.jpg" alt="Frame 1" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" /></div>
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-caption">Frame 001</div>
+                    </div>
+                    <div class="film-frame">
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-image"><img src="images/foto2.jpg" alt="Frame 2" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" /></div>
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-caption">Frame 002</div>
+                    </div>
+                    <div class="film-frame">
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-image"><img src="images/foto3.jpg" alt="Frame 3" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" /></div>
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-caption">Frame 003</div>
+                    </div>
+                    <div class="film-frame">
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-image"><img src="images/foto4.jpg" alt="Frame 4" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" /></div>
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-caption">Frame 004</div>
+                    </div>
+                    <div class="film-frame">
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-image"><img src="images/foto5.jpg" alt="Frame 5" loading="lazy" onerror="this.onerror=null;this.classList.add('img-fallback');" /></div>
+                        <div class="frame-perforations"><span></span><span></span><span></span><span></span></div>
+                        <div class="frame-caption">Frame 005</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         LOVE MAP (FITUR BARU)
+    ==================== -->
+    <section class="love-map-section" id="love-map" aria-label="Love Map">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Places</span>
+                <h2 class="section-title">Our Love Map</h2>
+                <p class="section-desc">Every place that holds a piece of our heart</p>
+            </div>
+            <div class="love-map-container" data-reveal="fade-up" data-delay="200">
+                <div class="love-map" id="love-map-canvas">
+                    <div class="map-marker" style="top: 30%; left: 20%;">
+                        <span class="marker-icon">📍</span>
+                        <span class="marker-label">First Meeting</span>
+                    </div>
+                    <div class="map-marker" style="top: 50%; left: 50%;">
+                        <span class="marker-icon">📍</span>
+                        <span class="marker-label">First Date</span>
+                    </div>
+                    <div class="map-marker" style="top: 70%; left: 70%;">
+                        <span class="marker-icon">📍</span>
+                        <span class="marker-label">First Trip</span>
+                    </div>
+                    <div class="map-marker" style="top: 40%; left: 80%;">
+                        <span class="marker-icon">📍</span>
+                        <span class="marker-label">Our Home</span>
+                    </div>
+                    <div class="map-marker" style="top: 20%; left: 60%;">
+                        <span class="marker-icon">📍</span>
+                        <span class="marker-label">The Proposal</span>
+                    </div>
+                    <div class="map-connection-lines"></div>
+                </div>
+                <p class="map-hint">💕 Every place tells a story of our love</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         COUNTDOWN
+    ==================== -->
+    <section class="countdown-section" id="countdown" aria-label="Special day countdown">
+        <div class="container">
+            <div class="section-header" data-reveal="fade-up">
+                <span class="section-tag">Special Day</span>
+                <h2 class="section-title">Countdown to Forever</h2>
+                <p class="section-desc">The moment we've been waiting for is almost here</p>
+            </div>
+            <div class="countdown-container" data-reveal="fade-up" data-delay="200">
+                <div class="countdown-flipper">
+                    <div class="flip-unit">
+                        <div class="flip-card" id="flip-days">
+                            <div class="flip-face flip-top">00</div>
+                            <div class="flip-face flip-bottom">00</div>
+                        </div>
+                        <span class="flip-label">Days</span>
+                    </div>
+                    <div class="flip-separator">:</div>
+                    <div class="flip-unit">
+                        <div class="flip-card" id="flip-hours">
+                            <div class="flip-face flip-top">00</div>
+                            <div class="flip-face flip-bottom">00</div>
+                        </div>
+                        <span class="flip-label">Hours</span>
+                    </div>
+                    <div class="flip-separator">:</div>
+                    <div class="flip-unit">
+                        <div class="flip-card" id="flip-minutes">
+                            <div class="flip-face flip-top">00</div>
+                            <div class="flip-face flip-bottom">00</div>
+                        </div>
+                        <span class="flip-label">Minutes</span>
+                    </div>
+                    <div class="flip-separator">:</div>
+                    <div class="flip-unit">
+                        <div class="flip-card" id="flip-seconds">
+                            <div class="flip-face flip-top">00</div>
+                            <div class="flip-face flip-bottom">00</div>
+                        </div>
+                        <span class="flip-label">Seconds</span>
+                    </div>
+                </div>
+                <div class="countdown-event" data-reveal="fade-up" data-delay="400">
+                    <span class="event-label">Until</span>
+                    <span class="event-name" id="event-name">Our Wedding Day</span>
+                    <span class="event-date" id="event-date">December 25, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         QUOTE SECTION
+    ==================== -->
+    <section class="quote-section" id="quote" aria-label="Love quote">
+        <div class="container">
+            <div class="quote-container" data-reveal="fade-up">
+                <div class="quote-mark quote-open">"</div>
+                <blockquote class="quote-text" id="quote-text">In all the world, there is no heart for me like yours.</blockquote>
+                <div class="quote-mark quote-close">"</div>
+                <cite class="quote-author" id="quote-author">— Maya Angelou</cite>
+                <div class="quote-decoration">
+                    <span class="decoration-heart">💕</span>
+                    <span class="decoration-line"></span>
+                    <span class="decoration-heart">💕</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================
+         FOOTER
+    ==================== -->
+    <footer class="main-footer" id="footer" aria-label="Footer">
+        <div class="footer-glow" aria-hidden="true"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-heart">💕</span>
+                    <h3 class="footer-title">Our Love Story</h3>
+                    <p class="footer-tagline">Forever and always, together</p>
+                </div>
+                <div class="footer-hearts">
+                    <span class="floating-footer-heart">❤️</span>
+                    <span class="floating-footer-heart">💕</span>
+                    <span class="floating-footer-heart">💖</span>
+                    <span class="floating-footer-heart">💗</span>
+                    <span class="floating-footer-heart">💝</span>
+                </div>
+                <div class="footer-bottom">
+                    <p class="footer-copyright">when by.ahdan</p>
+                    <p class="footer-year" id="footer-year">2026</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ====================
+         MUSIC PLAYER
+    ==================== -->
+    <div class="music-player" id="music-player" aria-label="Music player">
+        <button class="player-toggle" id="player-toggle" aria-label="Toggle music player">
+            <span class="player-icon">🎵</span>
+            <span class="player-pulse" aria-hidden="true"></span>
+        </button>
+        <div class="player-panel" id="player-panel" aria-hidden="true">
+            <div class="player-visualizer" id="player-visualizer">
+                <canvas id="visualizer-canvas" width="280" height="60" aria-label="Audio visualizer"></canvas>
+            </div>
+            <div class="player-info">
+                <span class="player-song">Our Song</span>
+                <span class="player-artist">Love Playlist</span>
+            </div>
+            <div class="player-controls">
+                <button class="player-btn btn-play" id="btn-play">▶</button>
+                <div class="player-progress">
+                    <div class="progress-bar" id="progress-bar" role="slider" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <span class="progress-time" id="progress-time">0:00 / 0:00</span>
+                </div>
+                <div class="player-volume">
+                    <span class="volume-icon">🔊</span>
+                    <input type="range" class="volume-slider" id="volume-slider" min="0" max="100" value="50" aria-label="Volume" />
+                </div>
+            </div>
+        </div>
+        <audio id="audio-player" src="music/song.mp3" preload="metadata"></audio>
+    </div>
+
+    <!-- ====================
+         TOAST
+    ==================== -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+        <span class="toast-icon">💕</span>
+        <span class="toast-message" id="toast-message"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
